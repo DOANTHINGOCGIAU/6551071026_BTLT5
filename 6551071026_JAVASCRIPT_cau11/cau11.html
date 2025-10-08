@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cau 11</title>
+</head>
+<body>
+    <script>
+        function reverseNumber(num){
+            if((num>=0)&&(num<=9)){
+                return num;
+            }
+            let reverseNum=0;
+            while(num!=0){
+                reverseNum=reverseNum*10+(num%10);
+                num=Math.floor(num/10);
+            }
+            return reverseNum;
+        }
+        var a=2384;
+        var b=2;
+     console.log("Ket qua sau khi dao nguoc day " + a + " la " + reverseNumber(a)); 
+     console.log("Ket qua sau khi dao nguoc day " + b + " la " + reverseNumber(b));
+     alert("Ket qua sau khi dao nguoc day " + a + " la " + reverseNumber(a));  
+     alert("Ket qua sau khi dao nguoc day " + b + " la " + reverseNumber(b)); 
+    </script>
+</body>
+</html>
